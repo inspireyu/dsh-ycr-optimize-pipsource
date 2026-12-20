@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pip Tsinghua mirror-first",
+    "description": "Adds a persistent prompt rule: use the Tsinghua PyPI mirror first for pip installs, downloads, and wheels, without trying the official index first or silently falling back. Prompt-only: it does not change pip configuration, intercept commands, or make network requests."
+  }
+}

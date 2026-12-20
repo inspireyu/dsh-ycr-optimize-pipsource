@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="A Python package with transfer arrows">
+  <path fill="#9DB4FF" d="M18 4.5 30.5 10.3 18 16 5.5 10.3Z"/>
+  <path fill="#4D68DB" d="M5.5 10.3 18 16v14.5L5.5 24.7Z"/>
+  <path fill="#384FB5" d="M18 16 30.5 10.3v14.4L18 30.5Z"/>
+  <path stroke="#F4F7FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M11.75 16.4v5.2m-3.5-.2 3.5 3.8 3.5-3.8"/>
+  <path stroke="#FFD27A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 19.4h6.1m-2-2 2 2-2 2M27.2 24.2h-6.1m2-2-2 2 2 2"/>
+</svg>

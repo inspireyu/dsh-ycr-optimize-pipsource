@@ -1,0 +1,56 @@
+{
+  "name": "dsh-ycr-optimize-pipsource",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness prompt plugin: prefer the Tsinghua PyPI mirror first for pip operations.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "pip",
+    "pypi",
+    "tsinghua",
+    "tuna",
+    "mirror"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/inspireyu/dsh-ycr-optimize-pipsource#readme",
+  "bugs": {
+    "url": "https://github.com/inspireyu/dsh-ycr-optimize-pipsource/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inspireyu/dsh-ycr-optimize-pipsource.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

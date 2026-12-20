@@ -1,6 +1,6 @@
 # dsh-ycr-optimize-pipsource
 
-给 DeepSeek Harness 的轻量包源提醒：让 Agent 做 pip 操作时，第一次就使用清华 PyPI 镜像，而不是先试官方源、失败后再切换。
+给 DeepSeek Harness 的轻量包源提醒：向系统提示词加入常驻规则，让 Agent 执行 pip install、pip download、pip wheel 时第一次就用清华 PyPI 镜像，不先探测官方 PyPI，失败也不静默回退。仅提示词层提醒，不修改 pip 配置、不拦截命令、不联网；支持自定义 indexUrl。
 
 **中文** | [English](#english)
 
